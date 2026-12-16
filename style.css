@@ -1,0 +1,23 @@
+:root{color-scheme:light dark;--ink:#19162a;--sub:#514f65;--bg:#f5f5fb;--panel:#fff;--line:#e7e6f2;--accent:#5736d9}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:100%/1.68 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo",sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+main{margin:auto;max-width:720px;padding:0 18px 2rem}
+header,footer,header a{display:flex;align-items:center;justify-content:space-between;gap:.6rem}
+header,footer{padding:1.4rem 0}
+header a:first-child{font-weight:900;font-size:1.55rem;color:var(--ink);letter-spacing:-.05em;text-decoration:none}
+img{border-radius:24%}
+a{color:var(--accent);font-weight:600;text-underline-offset:.25em}
+article,section{background:var(--panel);border-radius:24px;margin:0 0 1rem;padding:clamp(20px,4vw,36px)}
+section{background:linear-gradient(120deg,#5736d9,#3919ad);color:white}
+section strong{color:#d6ff73}
+h1{font-size:clamp(1.7rem,5vw,2.3rem);line-height:1.3;letter-spacing:-.045em;margin:.4rem 0 .75rem}
+h2{font-size:1.25rem;margin:0 0 .7rem;letter-spacing:-.03em}
+p{margin:.35rem 0 0}
+article p,footer{color:var(--sub)}
+ol{margin:0;padding-left:1.3rem}
+li+li{margin-top:.65rem}
+li::marker{font-weight:bold;color:var(--accent)}
+summary{cursor:pointer;font-weight:600;padding:1rem 0}
+details+details{border-top:1px solid var(--line)}
+details p{margin:0 0 1rem}
+@media(prefers-color-scheme:dark){:root{--ink:#f6f4ff;--sub:#c1bfd0;--bg:#11101b;--panel:#211f2b;--line:#393745;--accent:#c1afff}}

@@ -1,0 +1,30 @@
+{
+  "results": [
+    {
+      "id": "kraper-example-train",
+      "name": "도쿄 여행 전 공항 열차 확인",
+      "purpose": "공항에서 숙소까지 가는 열차의 첫차와 막차 시간을 확인해 두세요.",
+      "categories": [
+        "여행"
+      ],
+      "keywords": [
+        "열차",
+        "여행",
+        "도쿄"
+      ]
+    },
+    {
+      "id": "kraper-example-bag",
+      "name": "도쿄 여행 중 짐 보관",
+      "purpose": "역에서 짐을 맡길 곳을 찾고 숙소 체크인 시간을 확인하세요.",
+      "categories": [
+        "여행"
+      ],
+      "keywords": [
+        "숙소",
+        "짐 보관",
+        "도쿄"
+      ]
+    }
+  ]
+}
